@@ -7,11 +7,13 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "api:generate": "orval --config ./orval.config.js"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.2.1",
     "@tanstack/react-query": "^5.101.2",
+    "axios": "^1.22.0",
     "date-fns": "^4.4.0",
     "emoji-picker-react": "^4.19.1",
     "framer-motion": "^13.1.1",
@@ -37,6 +39,7 @@
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.4.24",
     "globals": "^16.5.0",
+    "orval": "^8.54.0",
     "vite": "^7.3.1"
   }
 }
