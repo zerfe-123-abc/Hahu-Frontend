@@ -15,7 +15,7 @@ const Navbar = ({ toggleSidebar }) => {
   const theme = useThemeStore((state) => state.theme);
   return (
     <ThemeBackground>
-      <nav className="w-full shrink-0 shadow-xl">
+      <nav className="w-full shrink-0 shadow-sm">
         <div className="mx-auto w-full px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
           <div className="flex items-center gap-2 shrink-0">
             <Button onClick={toggleSidebar} variant="ghost" size="icon">
